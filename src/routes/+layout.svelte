@@ -31,6 +31,7 @@
     />
     <link rel="icon" href="/favicon.png" />
     <link rel="alternate" type="application/json" href={cvJsonPath} title="Machine-readable CV (JSON Resume)" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Guide for AI agents (llms.txt)" />
     <meta name="author" content="Bence Séra-Szabó" />
     <meta property="og:title" content="Bence Séra-Szabó MD | Personal Website" />
     <meta
@@ -69,6 +70,7 @@
                 <!-- <a href="/blog">Blog</a> -->
                 <a href="/cv">CV</a>
                 <a href={cvJsonPath} data-sveltekit-reload>CV (JSON)</a>
+                <a href="/llms.txt" data-sveltekit-reload>For AI agents</a>
                 <a href="/projects">Projects</a>
                 <a href="/contact">Contact</a>
             </div>
@@ -136,7 +138,8 @@
 
     .footer-links {
         display: flex;
-        gap: 1.5rem;
+        flex-wrap: wrap;
+        gap: 0.5rem 1.5rem;
     }
 
     .footer-links a {
