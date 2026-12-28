@@ -1,0 +1,15 @@
+# Bence Séra-Szabó MD
+
+> Personal website of Bence Séra-Szabó MD, a physician and software/AI engineer based in Budapest, Hungary.
+
+For anything about Bence's experience, education, research, courses, skills or projects, use the JSON CV below instead of scraping the HTML pages. It is the complete version: project details that the CV page only shows after a click are included.
+
+## CV
+
+- [CV as JSON](https://seraszabobence.hu/cv.json): full CV in JSON Resume format (https://jsonresume.org/schema)
+- [CV as a web page](https://seraszabobence.hu/cv): the version to link to for human readers
+
+## Other pages
+
+- [Services](https://seraszabobence.hu/services): contracting services offered
+- [Contact](https://seraszabobence.hu/contact): contact form

@@ -1,15 +1,13 @@
 <script>
+  import { profile } from "#lib/models/profile";
 </script>
 
 <div class="summary-section">
   <h3>Professional Summary</h3>
   <div class="summary-content">
-    <p>
-      Experienced IT professional with a medical background, specializing in biomedical data analysis and healthcare technology solutions. Combining medical expertise with technical skills to develop innovative approaches to healthcare challenges.
-    </p>
-    <p>
-      Proficient in Python, machine learning, and data visualization with a focus on medical ontologies and healthcare data integration. Committed to leveraging technology to improve patient outcomes and healthcare delivery.
-    </p>
+    {#each profile.summary as paragraph}
+      <p>{paragraph}</p>
+    {/each}
   </div>
 </div>
 

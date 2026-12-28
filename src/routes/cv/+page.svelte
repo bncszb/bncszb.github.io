@@ -1,6 +1,7 @@
 <script lang="ts">
   import RoleSection from "#lib/components/role/RoleSection.svelte";
   import Skills from "#lib/components/skill/Skills.svelte";
+  import { cvJsonPath } from "#lib/models/profile";
   import workRoles from "#lib/models/roles/work-roles";
   import educationRoles from "#lib/models/roles/education-roles";
   import researchRoles from "#lib/models/roles/research-roles";
@@ -22,6 +23,11 @@
   <div class="cv-header">
     <h1>Bence Séra-Szabó <span class="md-title">MD</span></h1>
     <div class="cv-header-line"></div>
+    <p class="cv-machine-readable">
+      AI agents and parsers: use the complete
+      <a href={cvJsonPath} data-sveltekit-reload>machine-readable CV (JSON)</a>
+      instead of this page.
+    </p>
   </div>
 
   <div class="cv-container">
@@ -110,6 +116,12 @@
     width: 100px;
     background-color: var(--color-theme-1);
     margin: 0 auto;
+  }
+
+  .cv-machine-readable {
+    margin: 1rem 0 0;
+    font-size: 0.85rem;
+    color: var(--color-text-light);
   }
 
   .cv-container {

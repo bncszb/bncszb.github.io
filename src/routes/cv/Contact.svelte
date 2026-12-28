@@ -1,4 +1,5 @@
 <script>
+  import { profile } from "#lib/models/profile";
   import { Icon } from "svelte-icons-pack";
   import { FiGithub } from "svelte-icons-pack/fi";
   import { IoLocationOutline, IoLogoLinkedin } from "svelte-icons-pack/io";
@@ -16,7 +17,7 @@
       </div>
       <div class="contact-text">
         <span class="contact-label">Location</span>
-        <span>Budapest, Hungary</span>
+        <span>{profile.location.city}, {profile.location.country}</span>
       </div>
     </div>
 
@@ -27,7 +28,7 @@
       <div class="contact-text">
         <span class="contact-label">LinkedIn</span>
         <a
-          href="https://www.linkedin.com/in/szabob/"
+          href={profile.linkedin.url}
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -43,7 +44,7 @@
       <div class="contact-text">
         <span class="contact-label">GitHub</span>
         <a
-          href="https://github.com/bncszb"
+          href={profile.github.url}
           target="_blank"
           rel="noopener noreferrer"
         >

@@ -1,6 +1,7 @@
 <script lang="ts">
     import SidePanel from "#lib/components/side-panel/SidePanel.svelte";
     import { closePanel, panelState } from "#lib/components/side-panel/side-panel.svelte";
+    import { cvJsonPath } from "#lib/models/profile";
     import "../app.css";
     import Header from "./Header.svelte";
 
@@ -29,6 +30,7 @@
         content="Personal website of Bence Séra-Szabó MD, featuring professional experience, skills, and blog posts."
     />
     <link rel="icon" href="/favicon.png" />
+    <link rel="alternate" type="application/json" href={cvJsonPath} title="Machine-readable CV (JSON Resume)" />
     <meta name="author" content="Bence Séra-Szabó" />
     <meta property="og:title" content="Bence Séra-Szabó MD | Personal Website" />
     <meta
@@ -66,6 +68,7 @@
                 <a href="/">Home</a>
                 <!-- <a href="/blog">Blog</a> -->
                 <a href="/cv">CV</a>
+                <a href={cvJsonPath} data-sveltekit-reload>CV (JSON)</a>
                 <a href="/projects">Projects</a>
                 <a href="/contact">Contact</a>
             </div>
